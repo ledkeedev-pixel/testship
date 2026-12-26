@@ -1,0 +1,12 @@
+name: AncientShips
+version: 0.1.4
+main: ancientships.AncientShips
+api-version: '26.4'
+commands:
+  ships:
+    description: Ship recipes and admin tools
+    usage: /ships [helm|board|climb|steer|reload|give <id>]
+permissions:
+  ancientships.admin:
+    default: op
+

@@ -1,0 +1,31 @@
+name: "Phoenician Cargo Ship"
+scale: [5.6, 6, 7.65]   # width, height, length
+model-yaw-offset: 0
+visible-seats: true
+cruise-speed-fraction: 0.70
+reverse-speed-fraction: 0.45
+look-steering: false   # optional: steer toward the camera while moving
+speed: 15        # blocks per second
+acceleration: 4
+turn-rate: 35   # degrees per second
+storage: 54        # 0, or a multiple of 9 up to 54
+draft: 1.5
+half-width: 3.5
+bow: 11.48
+stern: 10.52
+# side, approximate deck height, forward (blocks). Visible benches snap to the deck. Seat 0 is the helm.
+seats:
+  - [0.0, 3.0, -7.65]
+  - [0.0, 3.0, -1.91]
+  - [-1.05, 3.0, 1.91]
+  - [1.05, 3.0, 8.61]
+recipe:
+  shape:
+    - "WWW"
+    - "CPC"
+    - "PPP"
+  ingredients:
+    W: WHITE_WOOL
+    C: CHEST
+    P: JUNGLE_PLANKS
+

@@ -1,0 +1,33 @@
+name: "Viking Longship"
+scale: [8.32, 7, 7.67]   # width, height, length
+model-yaw-offset: 0
+visible-seats: true
+cruise-speed-fraction: 0.70
+reverse-speed-fraction: 0.45
+look-steering: false   # optional: steer toward the camera while moving
+speed: 20        # blocks per second
+acceleration: 8
+turn-rate: 60   # degrees per second
+storage: 0        # 0, or a multiple of 9 up to 54
+draft: 0.88
+half-width: 2.6
+bow: 11.5
+stern: 11.5
+# side, approximate deck height, forward (blocks). Visible benches snap to the deck. Seat 0 is the helm.
+seats:
+  - [0.0, 1.75, -7.67]
+  - [-1.04, 1.75, -3.36]
+  - [1.04, 1.75, -3.36]
+  - [-1.04, 1.75, 2.4]
+  - [1.04, 1.75, 2.4]
+  - [0.0, 1.75, 7.19]
+recipe:
+  shape:
+    - "WWW"
+    - "PIP"
+    - "PPP"
+  ingredients:
+    W: RED_WOOL
+    I: IRON_INGOT
+    P: SPRUCE_PLANKS
+

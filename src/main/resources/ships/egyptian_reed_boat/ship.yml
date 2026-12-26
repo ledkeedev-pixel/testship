@@ -1,0 +1,28 @@
+name: "Egyptian Reed Boat"
+scale: [3.0, 2.5, 2.67]   # width, height, length
+model-yaw-offset: 0
+visible-seats: true
+cruise-speed-fraction: 0.70
+reverse-speed-fraction: 0.45
+look-steering: false   # optional: steer toward the camera while moving
+speed: 18        # blocks per second
+acceleration: 9
+turn-rate: 100   # degrees per second
+storage: 0        # 0, or a multiple of 9 up to 54
+draft: 0.23
+half-width: 0.75
+bow: 3.0
+stern: 3.0
+# side, approximate deck height, forward (blocks). Visible benches snap to the deck. Seat 0 is the helm.
+seats:
+  - [0.0, 0.47, -1.84]
+  - [0.0, 0.47, 1.5]
+recipe:
+  shape:
+    - " T "
+    - "CTC"
+    - "CCC"
+  ingredients:
+    C: SUGAR_CANE
+    T: STRING
+

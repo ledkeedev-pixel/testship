@@ -1,0 +1,34 @@
+name: "Bireme"
+scale: [7.2,6.4,11.6]
+model-yaw-offset: 0
+visible-seats: true
+speed: 19
+acceleration: 7
+turn-rate: 49
+storage: 9
+draft: 0.9
+half-width: 2.970
+bow: 17.200
+stern: 16.350
+deck-elements: [3,9,15,21,27]
+collision-detail-elements: [30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,559,573,577,579,581,583,585]
+hull-elements: [0,1,2,6,7,8,12,13,14,18,19,20,24,25,26,76,77,78,79,80]
+seats:
+  - [0.0,2.97,-12.008]
+  - [-1.5,2.52,-6.6]
+  - [1.5,2.52,-6.6]
+  - [-1.5,2.52,-0.8]
+  - [1.5,2.52,-0.8]
+  - [-1.5,2.52,7.0]
+  - [1.5,2.52,7.0]
+  - [0.0,2.97,12.008]
+recipe:
+  shape:
+    - "SWS"
+    - "RPR"
+    - "PPP"
+  ingredients:
+    S: STICK
+    W: WHITE_WOOL
+    R: COPPER_INGOT
+    P: SPRUCE_PLANKS

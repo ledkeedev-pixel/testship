@@ -1,0 +1,35 @@
+name: "Celtic Veneti Ship"
+scale: [8.0, 8, 10.0]   # width, height, length
+model-yaw-offset: 0
+visible-seats: true
+cruise-speed-fraction: 0.70
+reverse-speed-fraction: 0.45
+look-steering: false   # optional: steer toward the camera while moving
+speed: 17        # blocks per second
+acceleration: 4
+turn-rate: 32   # degrees per second
+storage: 0        # 0, or a multiple of 9 up to 54
+draft: 2.0
+half-width: 4.5
+bow: 15.0
+stern: 15.0
+# side, approximate deck height, forward (blocks). Visible benches snap to the deck. Seat 0 is the helm.
+seats:
+  - [0.0, 4.0, -9.38]
+  - [-2.0, 4.0, -5.0]
+  - [2.0, 4.0, -5.0]
+  - [-2.0, 4.0, -1.25]
+  - [2.0, 4.0, -1.25]
+  - [-2.0, 4.0, 5.0]
+  - [2.0, 4.0, 5.0]
+  - [0.0, 4.0, 9.38]
+recipe:
+  shape:
+    - "LLL"
+    - "PIP"
+    - "PPP"
+  ingredients:
+    L: LEATHER
+    I: IRON_INGOT
+    P: DARK_OAK_PLANKS
+

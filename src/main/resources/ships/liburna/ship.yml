@@ -1,0 +1,30 @@
+name: "Liburna"
+scale: [5.4,4.9,8]
+model-yaw-offset: 0
+visible-seats: true
+speed: 25
+acceleration: 11
+turn-rate: 85
+storage: 9
+draft: 0.53
+half-width: 1.890
+bow: 10.400
+stern: 10.150
+deck-elements: [3,9,15,21,27]
+collision-detail-elements: [30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,321,333]
+hull-elements: [0,1,2,6,7,8,12,13,14,18,19,20,24,25,26,76,77,78,79,80]
+seats:
+  - [0.0,1.92,-7.11]
+  - [-0.82,1.47,1.9]
+  - [0.82,1.47,1.9]
+  - [0.0,1.92,7.11]
+recipe:
+  shape:
+    - "SWS"
+    - "R R"
+    - "PSP"
+  ingredients:
+    S: STICK
+    W: WHITE_WOOL
+    R: IRON_INGOT
+    P: BIRCH_PLANKS
