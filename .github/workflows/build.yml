@@ -1,0 +1,35 @@
+name: Build plugin
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Get Paper 26.4
+        shell: pwsh
+        run: |
+          $agent = "AncientShips-build/1.0 (${{ github.server_url }}/${{ github.repository }})"
+          $builds = Invoke-RestMethod -UserAgent $agent "https://fill.papermc.io/v3/projects/paper/versions/26.4/builds"
+          $latest = $builds | Sort-Object id -Descending | Select-Object -First 1
+          New-Item -ItemType Directory -Force "$env:RUNNER_TEMP/paper" | Out-Null
+          Set-Location "$env:RUNNER_TEMP/paper"
+          Invoke-WebRequest -UserAgent $agent $latest.downloads.'server:default'.url -OutFile paper.jar
+          java "-Dpaperclip.patchonly=true" -jar paper.jar
+
+      - name: Compile
+        shell: pwsh
+        run: ./build.ps1 -PaperDirectory "$env:RUNNER_TEMP/paper"
+
+      - uses: actions/upload-artifact@v6
+        with:
+          name: AncientShips-plugin
+          path: build/*.jar
